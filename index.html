@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="table">
+        
+        <section class="table_header">
+                    
+<select id="entriesSelector">
+  <option value="5">5</option>
+  <option value="10" selected>10</option>
+  <option value="15">15</option>
+  <option value="20">20</option>
+  <option value="25">25</option>
+</select>
+            <h1>Customer Orders</h1>
+            <div class="input_group">
+            <input id="myInput" type="search" placeholder="Search"> 
+</div>
+        </section>
+        <section class="table_body">
+
+            <table>
+                <thead>
+
+                    <tr>
+
+                       <th class="sortable">ID</th>
+<th class="sortable">Customer Name</th>
+<th class="sortable">Location</th>
+<th class="sortable">Order Date</th>
+<th class="sortable">Status</th>
+<th class="sortable">Amount</th>
+
+
+
+                    </tr>
+                </thead>
+                <tbody id="myTable">
+    <tr class="row">
+        <td>1</td>
+        <td>Soha</td>
+        <td>Karachi</td>
+        <td>20 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$50</td>
+    </tr>
+    <tr class="row">
+        <td>2</td>
+        <td>Ayaan</td>
+        <td>Lahore</td>
+        <td>18 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$60</td>
+    </tr>
+    <tr class="row">
+        <td>3</td>
+        <td>Zoya</td>
+        <td>Islamabad</td>
+        <td>21 Sep, 2025</td>
+        <td>Pending</td>
+        <td>$45</td>
+    </tr>
+    <tr class="row">
+        <td>4</td>
+        <td>Hamza</td>
+        <td>Rawalpindi</td>
+        <td>19 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$55</td>
+    </tr>
+    <tr class="row">
+        <td>5</td>
+        <td>Fatima</td>
+        <td>Multan</td>
+        <td>22 Sep, 2025</td>
+        <td>Cancelled</td>
+        <td>$70</td>
+    </tr>
+    <tr class="row">
+        <td>6</td>
+        <td>Ahmed</td>
+        <td>Faisalabad</td>
+        <td>20 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$65</td>
+    </tr>
+    <tr class="row">
+        <td>7</td>
+        <td>Maryam</td>
+        <td>Hyderabad</td>
+        <td>21 Sep, 2025</td>
+        <td>Pending</td>
+        <td>$58</td>
+    </tr>
+    <tr class="row">
+        <td>8</td>
+        <td>Ali</td>
+        <td>Quetta</td>
+        <td>23 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$62</td>
+    </tr>
+    <tr class="row">
+        <td>9</td>
+        <td>Hassan</td>
+        <td>Peshawar</td>
+        <td>24 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$48</td>
+    </tr>
+    <tr class="row">
+        <td>10</td>
+        <td>Areeba</td>
+        <td>Sialkot</td>
+        <td>20 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$52</td>
+    </tr>
+    <tr class="row">
+        <td>11</td>
+        <td>Usman</td>
+        <td>Bahawalpur</td>
+        <td>18 Sep, 2025</td>
+        <td>Cancelled</td>
+        <td>$40</td>
+    </tr>
+    <tr class="row">
+        <td>12</td>
+        <td>Hina</td>
+        <td>Sargodha</td>
+        <td>22 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$67</td>
+    </tr>
+    <tr class="row">
+        <td>13</td>
+        <td>Bilal</td>
+        <td>Gujrat</td>
+        <td>19 Sep, 2025</td>
+        <td>Pending</td>
+        <td>$56</td>
+    </tr>
+    <tr class="row">
+        <td>14</td>
+        <td>Sara</td>
+        <td>Jhelum</td>
+        <td>21 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$59</td>
+    </tr>
+    <tr class="row">
+        <td>15</td>
+        <td>Yousuf</td>
+        <td>Abbottabad</td>
+        <td>20 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$53</td>
+    </tr>
+    <tr class="row">
+        <td>16</td>
+        <td>Iqra</td>
+        <td>Gujranwala</td>
+        <td>22 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$66</td>
+    </tr>
+    <tr class="row">
+        <td>17</td>
+        <td>Imran</td>
+        <td>Mardan</td>
+        <td>23 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$61</td>
+    </tr>
+    <tr class="row">
+        <td>18</td>
+        <td>Laiba</td>
+        <td>Sukkur</td>
+        <td>24 Sep, 2025</td>
+        <td>Pending</td>
+        <td>$50</td>
+    </tr>
+    <tr class="row">
+        <td>19</td>
+        <td>Rayan</td>
+        <td>Kohat</td>
+        <td>20 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$54</td>
+    </tr>
+    <tr class="row">
+        <td>20</td>
+        <td>Zainab</td>
+        <td>Kasur</td>
+        <td>21 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$68</td>
+    </tr>
+    <tr class="row">
+        <td>21</td>
+        <td>Saad</td>
+        <td>Larkana</td>
+        <td>22 Sep, 2025</td>
+        <td>Cancelled</td>
+        <td>$43</td>
+    </tr>
+    <tr class="row">
+        <td>22</td>
+        <td>Mahnoor</td>
+        <td>Mirpur</td>
+        <td>19 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$57</td>
+    </tr>
+    <tr class="row">
+        <td>23</td>
+        <td>Daniyal</td>
+        <td>Nawabshah</td>
+        <td>18 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$64</td>
+    </tr>
+    <tr class="row">
+        <td>24</td>
+        <td>Ayesha</td>
+        <td>Rahim Yar Khan</td>
+        <td>20 Sep, 2025</td>
+        <td>Pending</td>
+        <td>$49</td>
+    </tr>
+    <tr class="row">
+        <td>25</td>
+        <td>Talha</td>
+        <td>Dera Ghazi Khan</td>
+        <td>23 Sep, 2025</td>
+        <td>Delivered</td>
+        <td>$69</td>
+    </tr>
+
+    
+</tbody>
+            </table>
+<div id="pagination"></div>
+
+        </section>
+
+
+
+    </main>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js">
+        
+    </script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/simplePagination.js/1.6/jquery.simplePagination.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/simplePagination.js/1.6/simplePagination.min.css">
+    <script src="script.js"></script>
+    
+    
+</body>
+
+</html>
